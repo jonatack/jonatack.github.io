@@ -1,7 +1,7 @@
 Guidelines
 ----------
 
-Last updated 2026-09-22. Work in progress. Some redundancy likely.
+Last updated 2026-12-14. Work in progress. Some redundancy likely.
 
 
 CULTURE
@@ -34,14 +34,14 @@ Cultural principles:
 
 - kind, wise, strong, humble, service-oriented leadership, with extensive life and work experience, and reluctant to use power arbitrarily when not necessary
 - culture and leadership by example that minimizes ego, hubris, arrogance
-- a personal, opinionated project, with a leader, akin to Wladimir van der Laan in Bitcoin Core
+- a fairly opinionated project, with a leader / leaders, akin to Wladimir van der Laan in Bitcoin Core
 - when in doubt, by default assume good intentions and the most generous interpretation
 - encourage a climate free of snark, sneering, dunking, passive aggressive, smug, snide, sarcastic, dunking and dismissive responses
 - fairness: discourage double standards, siloes, and cliques
 - encourage tolerance
 - tough on the code but easy on the people, both with fellow developers (not only a small inner clique) and the outside community
 - clarify to strictly separate sex/love/identity and colleague collaboration, keep the personal out of the professional
-- do your own work and reviewing: don’t abuse AI/LLMs to the point of wasting others' time or being incapacitated if they stop working, don’t use other developers or trainees as a proxy, do not try to game the code/review process
+- do your own work and reviewing; don’t use other developers or trainees as a proxy, don't try to game the code/review process
 - encourage wisdom and prudence with the press; be very careful when talking with them, often wisest to avoid, cf the 2023 Wall Street Journal hit piece on core (https://www.wsj.com/finance/currencies/bitcoin-core-maintainers-crypto-7b93804, https://www.wsj.com/podcasts/the-journal/the-five-people-keeping-bitcoin-alive/5d156987-2868-4308-bc1d-adcb55d22468)
 
 FUNDING
@@ -78,7 +78,8 @@ CODE
 GOVERNANCE
 
 - minimize the influence of funding on governance; the code repo admin/management need to be fully separate from it
-- fair, evenhanded, strongly avoid/discourage double standards and favoritism, which have been the most demoralizing part of core social culture -- - merit-based, no DEI or woke (or critical race theory or anti-patriarchy) or masking/lockdown/vaccine political ideologies
+- fair, evenhanded, strongly avoid/discourage double standards and favoritism, which have been the most demoralizing part of core social culture
+- merit-based, no DEI or woke (or critical race theory or anti-patriarchy) or covidist masking/lockdown/vaccine political ideologies
 - encourage a culture of prioritizing experienced, wise and fair review
 - consistent merge bar for changes of similar criticality, no matter whose name is on it
 - open technical discussions on IRC, not everything moved to private “working group” channels like since several years in core
